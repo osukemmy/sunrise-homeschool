@@ -1,0 +1,41 @@
+<style>
+color: #f48c06;
+font-weight: bold;
+}
+.hero {
+padding: 60px;
+text-align: center;
+background: #fff1c1;
+}
+.hero h1 {
+color: #f48c06;
+font-size: 2.5rem;
+}
+.section {
+padding: 40px;
+max-width: 900px;
+margin: auto;
+}
+.footer {
+background: #f48c06;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 40px;
+}
+form input, form textarea {
+width: 100%;
+padding: 10px;
+margin: 8px 0;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+form button {
+background: #ffba08;
+color: white;
+padding: 12px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+</style>
